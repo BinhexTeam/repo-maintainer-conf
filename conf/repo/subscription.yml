@@ -1,4 +1,4 @@
-subscriptions:
+subscription:
   branches:
     - "16.0"
     - "17.0"
@@ -7,6 +7,6 @@ subscriptions:
     - "20.0"
   category: Subscription
   default_branch: "19.0"
-  name: Subscriptions
+  name: Subscription
   psc: subscription-maintainers
   psc_rep: subscription-maintainers-psc-representative
